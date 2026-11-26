@@ -7,14 +7,18 @@ var mySwiper1 = new Swiper('.swiper1', {
 });
 
 var mySwiper2 = new Swiper('.swiper2', {
-	slideToClickedSlide: true,
-	controller: {
-		control: mySwiper1,
-		inverse: false,
-		by: 'slide'
-	},
-	spaceBetween: 10,
-	slidesPerView: 3,
-	slideToClickedSlide: true
+    spaceBetween: 10,
+    slidesPerView: 3
 });
-mySwiper1.controller.control = mySwiper2;
+
+if (mySwiper1.el && mySwiper2.el) {
+    mySwiper1.on('slideChange', function () {
+        mySwiper2.slideTo(mySwiper1.activeIndex);
+    });
+
+    mySwiper2.on('tap', function () {
+        if (mySwiper2.clickedIndex !== undefined) {
+            mySwiper1.slideTo(mySwiper2.clickedIndex);
+        }
+    });
+}
