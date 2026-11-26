@@ -794,6 +794,21 @@
             },
             "image": "welcome2026/welcome_2026-1.jpg",
             "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "11",
+            "date": "18",
+            "title": {
+                "ja": "多文化クイズ大会を行いました",
+                "en": "We held a multicultural quiz competition."
+            },
+            "link_file": {
+                "ja": "tabunkaquiz_2026-ja.html",
+                "en": "tabunkaquiz_2026.html"
+            },
+            "image": "tabunkaquiz2026/DSC00926.JPG",
+            "note": ""
         }
     ]
 }
