@@ -719,6 +719,96 @@
             },
             "image": "ohanami2026/IMG_8864.jpg",
             "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "7",
+            "date": "8",
+            "title": {
+                "ja": "3回生と顔合わせを行いました！",
+                "en": "We had a face-to-face meeting with our 3rd year students!"
+            },
+            "link_file": {
+                "ja": "3kaisei_2026-ja.html",
+                "en": "3kaisei_2026.html"
+            },
+            "image": "3kaisei2026/3kaisei_1.jpg",
+            "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "7",
+            "date": "15",
+            "title": {
+                "ja": "研究室メンバーの親睦を深めるため、ビアガーデンを行いました！",
+                "en": "We held a beer garden gathering to strengthen the relationships among the members of our laboratory!"
+            },
+            "link_file": {
+                "ja": "beergarden_2026-ja.html",
+                "en": "beergarden_2026.html"
+            },
+            "image": "beergarden2026/IMG_6180.jpg",
+            "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "7",
+            "date": "22",
+            "title": {
+                "ja": "育英西中学生へプログラミング講座を行いました。",
+                "en": "A programming course was held for Ikueinishi Junior High School students."
+            },
+            "link_file": {
+                "ja": "ikueinishiProgramming6-ja.html",
+                "en": "ikueinishiProgramming6.html"
+            },
+            "image": "IKNS_20267/IKNS20267-1.JPG",
+            "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "9",
+            "date": "3",
+            "title": {
+                "ja": "コラボレーションデザイン研究室と合同BBQパーティーを行いました。",
+                "en": "We held a joint BBQ party with collaboration design lab!"
+            },
+            "link_file": {
+                "ja": "jointbbq2026-ja.html",
+                "en": "jointbbq2026.html"
+            },
+            "image": "jointbbq2026/pict1.jpg",
+            "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "10",
+            "date": "14",
+            "title": {
+                "ja": "3回生の新歓を行いました！",
+                "en": "We held a welcome party for the 3rd year students!"
+            },
+            "link_file": {
+                "ja": "welcome_2026-ja.html",
+                "en": "welcome_2026.html"
+            },
+            "image": "welcome2026/welcome_2026-1.jpg",
+            "note": ""
+        },
+        {
+            "year": "2026",
+            "month": "11",
+            "date": "18",
+            "title": {
+                "ja": "多文化クイズ大会を行いました",
+                "en": "We held a multicultural quiz competition."
+            },
+            "link_file": {
+                "ja": "tabunkaquiz_2026-ja.html",
+                "en": "tabunkaquiz_2026.html"
+            },
+            "image": "tabunkaquiz2026/DSC00926.JPG",
+            "note": ""
         }
     ]
 }

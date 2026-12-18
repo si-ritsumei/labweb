@@ -62,14 +62,12 @@
         {
             "name":{"ja":"森 由璃亜","en":"Yuria MORI"},
             "image":"2023/23Mori_yuria.JPG",
-            "main_link":"",
-            "links":[],
+            "main_link":"https://yuri-fsd.github.io/portfolio/",
+            "links":[{"class":"fa-solid fa-circle-user","link":"https://yuri-fsd.github.io/portfolio/"}],
             "note":""
-        }
-    ],
-    "M1":[
-        {
-            "name":{"ja":"BAHOO Muhammad Ehtesham","en":"BAHOO Muhammad Ehtesham"},
+        },
+                {
+            "name":{"ja":"BAHOO Ehtesham","en":"BAHOO Ehtesham"},
             "image":"2025/25Ehtesham.png",
             "main_link":"https://ehteshambahoo.github.io/Portfolio-Sham/",
             "links":[{"class":"fa-solid fa-circle-user","link":"https://ehteshambahoo.github.io/Portfolio-Sham/"}],
@@ -81,7 +79,9 @@
             "main_link":"",
             "links":[],
             "note":""
-        },
+        }
+    ],
+    "M1":[
         {
             "name":{"ja":"WU Wenbo","en":"WU Wenbo"},
             "image":"2023/23wu.jpg",
@@ -123,6 +123,15 @@
                 {"class":"fa-solid fa-circle-user","link":"https://yamauchiryo.github.io/portfolio/"}
             ],
             "note":""
+        },
+        {
+            "name":{"ja":"橋村 陸矢","en":"Rikuya HASHIMURA"},
+            "image":"2024/24hashimura.jpg",
+            "main_link":"",
+            "links":[
+                {"class":"fa-solid fa-circle-user","link":""}
+            ],
+            "note":""
         }
     ],
     "B4":[
@@ -143,13 +152,6 @@
         {
             "name":{"ja":"西森 将太","en":"Syota NISHIMORI"},
             "image":"avatar/avatar1.png",
-            "main_link":"",
-            "links":[],
-            "note":""
-        },
-        {
-            "name":{"ja":"TANG Yuxuan","en":"TANG Yuxuan"},
-            "image":"avatar/avatar3.png",
             "main_link":"",
             "links":[],
             "note":""
@@ -211,7 +213,7 @@
             "note": ""
         },
         {
-            "name": {"ja": "藤原 琉星", "en": "Ryuusei FUJIWARA"},
+            "name": {"ja": "藤原 琉星", "en": "Ryusei FUJIWARA"},
             "image": "2025/25fujiwara.png",
             "main_link": "",
             "links": [],
@@ -253,6 +255,76 @@
             "main_link":"",
             "links":[],
             "note":""
+        },
+        {
+            "name": {"ja": "畝原 司", "en": "Tsukasa UNEHARA"},
+            "image": "avatar/avatar1.png",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "片桐 謙信", "en": "Kenshin KATAGIRI"},
+            "image": "2026/26Katagiri.png",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "加藤 亜由夢", "en": "Ayumu KATO"},
+            "image": "2026/26Kato.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "島本 優衣", "en": "Yui SHIMAMOTO"},
+            "image": "2026/26Shimamoto.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "高畠 佐英", "en": "Sae TAKABATAKE"},
+            "image": "2026/26Takabatake.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "永本 彰", "en": "Sho NAGAMOTO"},
+            "image": "2026/26Nagamoto.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "藤尾 梨乃", "en": "Rino FUJIO"},
+            "image": "2026/26Fujio.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "宮川 歩乃香", "en": "Honoka MIYAGAWA"},
+            "image": "2026/26Miyagawa.jpeg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "安岡 晃生", "en": "Kosei YASUOKA"},
+            "image": "2026/26Yasuoka.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
+        },
+        {
+            "name": {"ja": "SUI Dongyang", "en": "SUI Dongyang"},
+            "image": "2026/26Sui.jpg",
+            "main_link": "",
+            "links": [],
+            "note": ""
         }
     ]
 }
