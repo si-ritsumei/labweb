@@ -803,6 +803,32 @@
             },
             "image":"PRIMA/prima2026.png",
             "note":""
+        },
+        {
+            "year":"2026", "month":"12", "date":"17",
+            "text":{
+                "ja":"山内さんが、PRIMA 2026で研究発表を行い、Best Student Paper Awardを受賞しました！",
+                "en":"Mr. Yamauchi gave a presentation at PRIMA 2026 and received the Best Student Paper Award!"
+                },
+            "link_file":{
+                "ja":"prima2026_presentation-ja.html",
+                "en":"prima2026_presentation.html"
+            },
+            "image":"PRIMA/photo/prima2026_2.jpg",
+            "note":""
+        },
+        {
+            "year":"2026", "month":"12", "date":"5",
+            "text":{
+                "ja":"中川さんと飛澤さんが、WI-IAT 2026で研究発表を行いました！",
+                "en":"Mr. Nakagawa and Mr. Tobisawa gave research presentations at WI-IAT 2026!"
+                },
+            "link_file":{
+                "ja":"wiiat2026_presentation-ja.html",
+                "en":"wiiat2026_presentation.html"
+            },
+            "image":"WIIAT/photo/wiiat2026_1.jpg",
+            "note":""
         }
     ]
 }
